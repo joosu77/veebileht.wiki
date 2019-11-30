@@ -1,4 +1,4 @@
-Welcome to the veebileht wiki!
+Tere tulemast veebilehe wikisse!
 
 Meie veebileht tutvustab siia tulijatele, kuidas teha lihtsamat sorti veebilehte.
 
