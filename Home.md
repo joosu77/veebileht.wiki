@@ -7,7 +7,7 @@ Tiimi liikmed: Karl Joosep Kahk, Joosep Näks ja Sander Roosalu.
 Tööjaotus:
 Karl Joosep Kahk: CSS, näidiskoodilõigud;
 Joosep Näks: Kõik Javascriptiga seonduv, Vahelehed;
-Sander Roosalu: Avalehe HTML, näidiskoodilõigud, veits wikit.
+Sander Roosalu: Avalehe HTML, näidiskoodilõigud, wiki.
 
 Probleemi tekitajad:
 Kuidas HTML-i märgendeid tekstina kuvada lehel;
